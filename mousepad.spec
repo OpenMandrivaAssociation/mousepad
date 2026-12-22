@@ -4,7 +4,7 @@
 
 Summary:	A simple text editor for Xfce
 Name:		mousepad
-Version:	0.7.0
+Version:	0.7.1
 Release:	1
 License:	GPLv2+
 Group:		Editors
